@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Database (Don't commit local data)
+*.sqlite3
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor Files
+.vscode/
+.idea/
+
+# OS Specific
+.DS_Store
+Thumbs.db
